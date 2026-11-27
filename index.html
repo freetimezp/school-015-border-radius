@@ -1,18 +1,400 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta name="theme-color" content="#f5f2ed" />
 
-<body>
-    start
+        <title>Radius Lab — CSS Learning 015</title>
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Main Styles -->
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <!-- =================================
+             NAVIGATION
+        ================================== -->
+
+        <header class="topbar">
+            <a href="#" class="brand">
+                <span class="brand-mark">R.</span>
+
+                <span> Radius<span class="brand-light">Lab</span> </span>
+            </a>
+
+            <div class="topbar-center">
+                <span class="course-label">CSS PLAYGROUND</span>
+                <span class="course-number">LESSON 015</span>
+            </div>
+
+            <a href="#playground" class="topbar-link">
+                Experiment <span>↗</span>
+            </a>
+        </header>
+
+        <!-- =================================
+             MAIN CONTENT
+        ================================== -->
+
+        <main class="page-container">
+            <!-- HERO -->
+
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        CSS FUNDAMENTALS / 015
+                    </div>
+
+                    <h1>
+                        Make it<br />
+                        <span>round.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        From sharp corners to soft curves. Discover how one CSS
+                        property can completely change the personality of an
+                        element.
+                    </p>
+
+                    <a href="#radius-gallery" class="hero-button">
+                        Explore border radius
+                        <span>↓</span>
+                    </a>
+                </div>
+
+                <!-- Decorative Hero Composition -->
+
+                <div class="hero-art">
+                    <div class="hero-orbit orbit-one"></div>
+                    <div class="hero-orbit orbit-two"></div>
+
+                    <div class="hero-art-label">
+                        <span>SHAPE STUDY</span>
+                        <span>015 / 025</span>
+                    </div>
+
+                    <div class="hero-shape hero-shape-back"></div>
+
+                    <div class="hero-shape hero-shape-main">
+                        <span>RADIUS</span>
+                        <strong>48px</strong>
+                    </div>
+
+                    <div class="hero-shape hero-shape-small"></div>
+
+                    <div class="hero-sticker">
+                        <span>LESS</span>
+                        <span>SHARP</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RADIUS GALLERY -->
+
+            <section class="section gallery-section" id="radius-gallery">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">01 / SHAPE COLLECTION</span>
+                        <h2>One box. Many shapes.</h2>
+                    </div>
+
+                    <p>
+                        Change the corner radius and watch a simple rectangle
+                        transform.
+                    </p>
+                </div>
+
+                <div class="radius-grid">
+                    <!-- CARD 01 -->
+
+                    <article class="radius-card radius-card-square">
+                        <div class="radius-card-header">
+                            <span class="radius-index">01</span>
+                            <span class="radius-tag">DEFAULT</span>
+                        </div>
+
+                        <div class="radius-demo">
+                            <div class="radius-shape shape-square"></div>
+                        </div>
+
+                        <h3>Sharp corners</h3>
+
+                        <p>No rounding. A clean geometric shape.</p>
+
+                        <code>border-radius: 0;</code>
+                    </article>
+
+                    <!-- CARD 02 -->
+
+                    <article class="radius-card radius-card-soft">
+                        <div class="radius-card-header">
+                            <span class="radius-index">02</span>
+                            <span class="radius-tag">SUBTLE</span>
+                        </div>
+
+                        <div class="radius-demo">
+                            <div class="radius-shape shape-soft"></div>
+                        </div>
+
+                        <h3>Soft corners</h3>
+
+                        <p>A gentle curve for a softer appearance.</p>
+
+                        <code>border-radius: 12px;</code>
+                    </article>
+
+                    <!-- CARD 03 -->
+
+                    <article class="radius-card radius-card-rounded">
+                        <div class="radius-card-header">
+                            <span class="radius-index">03</span>
+                            <span class="radius-tag">ROUNDED</span>
+                        </div>
+
+                        <div class="radius-demo">
+                            <div class="radius-shape shape-rounded"></div>
+                        </div>
+
+                        <h3>Rounded rectangle</h3>
+
+                        <p>More pronounced curves on every corner.</p>
+
+                        <code>border-radius: 28px;</code>
+                    </article>
+
+                    <!-- CARD 04 -->
+
+                    <article class="radius-card radius-card-pill">
+                        <div class="radius-card-header">
+                            <span class="radius-index">04</span>
+                            <span class="radius-tag">PILL</span>
+                        </div>
+
+                        <div class="radius-demo">
+                            <div class="radius-shape shape-pill"></div>
+                        </div>
+
+                        <h3>Pill shape</h3>
+
+                        <p>Fully rounded ends create a capsule.</p>
+
+                        <code>border-radius: 999px;</code>
+                    </article>
+                </div>
+            </section>
+
+            <!-- INTERACTIVE PLAYGROUND -->
+
+            <section class="section playground-section" id="playground">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label"
+                            >02 / INTERACTIVE PLAYGROUND</span
+                        >
+                        <h2>Shape it yourself.</h2>
+                    </div>
+
+                    <p>
+                        Adjust the radius and experiment with different corner
+                        combinations.
+                    </p>
+                </div>
+
+                <div class="playground-layout">
+                    <!-- PREVIEW -->
+
+                    <div class="playground-preview">
+                        <div class="preview-top">
+                            <span>LIVE PREVIEW</span>
+                            <span class="preview-status">
+                                <span></span>
+                                INTERACTIVE
+                            </span>
+                        </div>
+
+                        <div class="preview-stage">
+                            <div class="preview-shape" id="preview-shape">
+                                <span>YOUR SHAPE</span>
+                            </div>
+                        </div>
+
+                        <div class="preview-bottom">
+                            <span>CSS PROPERTY</span>
+                            <strong>border-radius</strong>
+                        </div>
+                    </div>
+
+                    <!-- CONTROLS -->
+
+                    <div class="playground-controls">
+                        <div class="controls-heading">
+                            <div>
+                                <span class="controls-label">CUSTOMIZE</span>
+                                <h3>Corner settings</h3>
+                            </div>
+
+                            <button class="reset-button" id="reset-radius">
+                                Reset ↺
+                            </button>
+                        </div>
+
+                        <!-- Uniform Radius -->
+
+                        <div class="control-group">
+                            <div class="control-title">
+                                <label for="radius-all"> All corners </label>
+
+                                <output id="radius-all-value">24px</output>
+                            </div>
+
+                            <input
+                                type="range"
+                                id="radius-all"
+                                min="0"
+                                max="120"
+                                value="24"
+                            />
+                        </div>
+
+                        <!-- Individual Corners -->
+
+                        <div class="corner-controls">
+                            <div class="corner-control">
+                                <label for="radius-tl">Top left</label>
+                                <input
+                                    type="number"
+                                    id="radius-tl"
+                                    min="0"
+                                    max="200"
+                                    value="24"
+                                />
+                            </div>
+
+                            <div class="corner-control">
+                                <label for="radius-tr">Top right</label>
+                                <input
+                                    type="number"
+                                    id="radius-tr"
+                                    min="0"
+                                    max="200"
+                                    value="24"
+                                />
+                            </div>
+
+                            <div class="corner-control">
+                                <label for="radius-br">Bottom right</label>
+                                <input
+                                    type="number"
+                                    id="radius-br"
+                                    min="0"
+                                    max="200"
+                                    value="24"
+                                />
+                            </div>
+
+                            <div class="corner-control">
+                                <label for="radius-bl">Bottom left</label>
+                                <input
+                                    type="number"
+                                    id="radius-bl"
+                                    min="0"
+                                    max="200"
+                                    value="24"
+                                />
+                            </div>
+                        </div>
+
+                        <!-- CSS Output -->
+
+                        <div class="css-output">
+                            <div class="css-output-header">
+                                <span>GENERATED CSS</span>
+
+                                <button id="copy-css">Copy code</button>
+                            </div>
+
+                            <pre><code id="css-code">border-radius: 24px;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUICK GUIDE -->
+
+            <section class="section radius-guide" id="radius-guide">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">03 / CSS KNOWLEDGE</span>
+                        <h2>Understand the curves.</h2>
+                    </div>
+
+                    <p>
+                        A few useful ways to control the shape of your elements.
+                    </p>
+                </div>
+
+                <div class="guide-grid">
+                    <article class="guide-card">
+                        <span class="guide-number">01</span>
+                        <h3>One value</h3>
+                        <p>Apply the same radius to all four corners.</p>
+                        <code>border-radius: 20px;</code>
+                    </article>
+
+                    <article class="guide-card">
+                        <span class="guide-number">02</span>
+                        <h3>Four values</h3>
+                        <p>Set each corner individually, clockwise.</p>
+                        <code>border-radius: 10px 20px 30px 40px;</code>
+                    </article>
+
+                    <article class="guide-card">
+                        <span class="guide-number">03</span>
+                        <h3>Percentage</h3>
+                        <p>Use percentages to create proportional curves.</p>
+                        <code>border-radius: 50%;</code>
+                    </article>
+
+                    <article class="guide-card">
+                        <span class="guide-number">04</span>
+                        <h3>Elliptical radius</h3>
+                        <p>
+                            Use a slash to define horizontal and vertical radii.
+                        </p>
+                        <code>border-radius: 50% / 25%;</code>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- =================================
+             FOOTER
+        ================================== -->
+
+        <footer class="footer">
+            <a href="#" class="footer-brand">
+                <span class="brand-mark">R.</span>
+                RadiusLab
+            </a>
+
+            <span>CSS FUNDAMENTALS — LESSON 015</span>
+
+            <span>MAKE SOMETHING ROUND.</span>
+        </footer>
+
+        <!-- Main Script -->
+        <script src="./assets/js/main.js"></script>
+    </body>
 </html>
